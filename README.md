@@ -1,6 +1,6 @@
 # Hi, I'm Fatema Taher 👋
 
-AI Engineer (Helwan University, Faculty of Computers and Artificial Intelligence, class of 2026). I build and ship machine learning systems: computer vision, NLP and LLM evaluation, with a focus on models that run in real applications.
+I build and ship machine learning systems: computer vision, NLP and LLM evaluation, with a focus on models that run in real applications.
 
 📍 Helwan, Cairo, Egypt · 🔗 [LinkedIn](https://www.linkedin.com/in/fatema-taher-356455258)
 
